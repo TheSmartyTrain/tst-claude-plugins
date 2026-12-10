@@ -35,6 +35,7 @@ Ask, one at a time. Skip any the brief already answers and that the person confi
 4. How long does each kind of information need to be kept, and what happens to it then?
 5. Which outside services will see it? (Anthropic, OpenAI, ElevenLabs, Firebase, HubSpot, DeepL...)
 6. Could it involve health, disability or reasonable adjustments, ethnicity, religion, sexuality, trade union membership, children, salary or HR records?
+7. Will it score, rank, sift, flag or recommend anything about an individual person, for recruitment, selection, promotion, performance, assessment or access to an opportunity? If yes, who decides each case, and do they see the case and can they change the outcome before it applies?
 
 ## Step 3: Decide the new tier and what it needs
 
@@ -44,7 +45,7 @@ Use the same table as the `new-tool` skill.
 |---|---|---|
 | **1, internal** | TST staff only | One Development Authority member |
 | **2, client-facing** | Clients, the public, or anyone outside TST | One member; **Sam Green must approve** if a client's people's data is involved |
-| **3, high risk** | Any answer to step 2 question 6 is yes, or AI processes people's personal data, or a client contract restricts the data | One member; **Sam Green must approve** if client data is involved; a DPIA is needed |
+| **3, high risk** | Any answer to step 2 question 6 is yes, or the answer to question 7 is yes (it scores, ranks or sifts people), or AI processes people's personal data, or a client contract restricts the data | One member; **Sam Green must approve** if client data is involved; a DPIA is needed |
 
 Then list what the new tier needs before go-live, as a checklist the person can follow.
 
@@ -61,6 +62,7 @@ Then list what the new tier needs before go-live, as a checklist the person can 
   - a DPIA
   - sensitive fields kept apart and every read of them logged
   - Sam Green's confirmation that the client contract covers the processing
+  - if it scores, ranks or sifts people: the person who decides each case named in the brief, and the review, response and challenge steps people are offered
 
 Tell the person the tier, why, and the checklist. Ask if anything you've assumed is wrong.
 

@@ -61,6 +61,7 @@ Ask these one at a time. They decide everything that follows.
 4. How long does the information need to be kept, and why that long? "Forever" is not an answer; help them pick a real period tied to a real need (the end of a programme, a report date, 12 months).
 5. Will any AI or outside service see what it collects? (Claude/Anthropic, OpenAI, ElevenLabs, Firebase, HubSpot, DeepL and so on.)
 6. Could it ever involve health, disability or reasonable adjustments, ethnicity, religion, sexuality, trade union membership, children, salary or HR records? If yes, it is high risk, whatever else is true.
+7. Will it score, rank, sift, flag or recommend anything about an individual person, for recruitment, selection, promotion, performance, assessment or access to an opportunity? This applies with or without AI. If yes, ask: **who decides each case, and do they see the case and can they change the outcome before it applies?**
 
 If the answer to 1 is yes, also ask: **what is the least information that would still do the job?** Suggest leaving fields out where you can (a first name instead of a full name, no email unless they will actually email people).
 
@@ -73,7 +74,7 @@ Work out the tier from the answers. The higher of "who uses it" and "what data" 
 | **P, prototype** | No real personal data at all (synthetic or public data only), short-lived, for trying an idea | None. The intake issue is the record |
 | **1, internal** | Used only by TST staff; may hold TST staff or commercial data | One Development Authority member |
 | **2, client-facing** | Used by clients or the public, or collects anything about people outside TST | One member; **Sam Green must approve** if a client's people's data is involved |
-| **3, high risk** | Any answer to step 3 question 6 is yes, or AI processes people's personal data, or a client contract restricts the data | One member; **Sam Green must approve** if client data is involved; a DPIA is needed |
+| **3, high risk** | Any answer to step 3 question 6 is yes, or the answer to question 7 is yes (it scores, ranks or sifts people), or AI processes people's personal data, or a client contract restricts the data | One member; **Sam Green must approve** if client data is involved; a DPIA is needed |
 
 Then the home:
 
@@ -111,6 +112,7 @@ Write `brief.md` in the folder the tool will live in (create the folder; use a k
 - **Kept for:** <period and reason>
 - **Outside services that see it:** <list, or "none">
 - **High-risk categories:** <list, or "none">
+- **Decisions about people:** <"none", or what is scored, ranked or sifted, for what, and who decides each case>
 
 ## Decision
 <Tier and home, with the reasons. What's needed before go-live.>
@@ -136,3 +138,5 @@ Tell the person the issue link and who needs to approve it.
 - **Real data appears in the conversation.** If someone pastes real names, emails or client records, don't repeat them back or write them into any file. Ask them to describe the shape of the data instead, and suggest synthetic examples.
 - **"It's only temporary."** Temporary tools with real data are exactly the ones that end up permanent. Treat them by what they hold, not by how long they're meant to last.
 - **A client asks for something unusual with their people's data.** Note it under Open questions and flag it for Sam Green.
+- **It scores, ranks or sifts people (step 3 question 7).** TST's standard is that no tool decides about a person on its own: the brief must name who decides each case, and that person must see the case and be able to change the outcome before it applies. Spot-checking a sample, setting thresholds or approving the design does not count, and a tool that ranks applicants before a person picks from the top is still deciding about the ones it ranked low. If the client wants decisions made with no person deciding, note it under Open questions and flag it for Sam Green: it needs the client's written instruction, the safeguards the law requires (telling people about the decision, letting them respond, a person who reviews it on request, a way to contest it) and a DPIA. This follows the ICO's guidance on automated decision-making under UK GDPR Articles 22A to 22D.
+- **AI that gives feedback or teaches** (a lab verdict, a coaching reply, a summary of a group's themes) is not a decision about a person, so question 7 is "no", unless its output feeds a score someone else uses to judge that person.
