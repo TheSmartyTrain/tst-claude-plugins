@@ -39,5 +39,9 @@ body:
     attributes: { label: Data, description: "About people (what, or none); the least needed; who is controller; how long it's kept and why; outside services that see it; any health, ethnicity, children, salary or HR data." }
     validations: { required: true }
   - type: textarea
+    id: decisions
+    attributes: { label: Decisions about people, description: "Does it score, rank, sift, flag or recommend anything about a person for recruitment, selection, promotion, performance, assessment or an opportunity? If yes, what, and who decides each case. If none, say none." }
+    validations: { required: true }
+  - type: textarea
     id: open
     attributes: { label: Open questions }
